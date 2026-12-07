@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
+    <meta name="description" content="daftar makanan terlengkap se indonesia">
+    <meta name="keywords" content="daftar makanan - makanan Indonesia">
+    
+    <title>makanan terlengkap beserta informasinya</title>
     <title>@yield('title', 'Tasty Food')</title>
 
     {{-- Font sesuai desain: Montserrat (judul) & Poppins (isi) --}}

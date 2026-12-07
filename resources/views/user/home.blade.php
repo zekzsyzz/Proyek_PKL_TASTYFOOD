@@ -6,8 +6,11 @@
 @section('header_class', 'absolute inset-x-0 top-0 bg-transparent')
 
 @section('content')
-
-
+<head>
+    <title>makanan terlengkap beserta informasinya</title>
+    <meta name="description" content="daftar makanan terlengkap se indonesia">
+    <meta name="keywords" content="daftar makanan - makanan Indonesia">
+</head>
 {{-- ============ HERO ============ --}}
 <section class="relative overflow-hidden bg-[#f4f4f4]">
     <div class="mx-auto w-full max-w-6xl px-6 pb-12 pt-36 lg:pb-40 lg:pt-52">
